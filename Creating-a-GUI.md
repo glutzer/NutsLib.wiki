@@ -19,6 +19,6 @@ A widget will align to it's parent based on what is set with Align(). It will al
 # Fitting children
 Child sizing can be set with ChildSizing(). The once flag can be set to only try to fit it's immediate children.
 
-# Using a GUI.
+# Using a GUI
 Simply create your new GUI object and call TryOpen() to open it with the GUI manager, this GUI extends the vanilla GUI.
 
